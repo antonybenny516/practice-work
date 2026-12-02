@@ -1,0 +1,45 @@
+# TWS — The Web Studio
+
+> TWS (The Web Studio) is a web design and development studio in Kerala, India. We design and build websites, online stores and web apps, and offer UI/UX design, SEO, branding, digital marketing and website maintenance for clients in India and worldwide.
+
+Contact: hello@thewebstudio.agency · +91 90 90 20 90 26 (call or WhatsApp) · Kerala, India · https://thewebstudio.agency/contact/
+
+## Main pages
+
+- [Home](https://thewebstudio.agency/): Overview of the studio, services, selected work and FAQ
+- [About](https://thewebstudio.agency/about/): Who we are, how we work and our team
+- [Services](https://thewebstudio.agency/services/): All eight services in one place
+- [Works](https://thewebstudio.agency/works/): Case studies of websites we have designed and built
+- [Blog](https://thewebstudio.agency/blogs/): Articles on web design, conversion and SEO
+- [FAQ](https://thewebstudio.agency/faq/): Answers about services, process, timelines and support
+- [Contact](https://thewebstudio.agency/contact/): Enquiry form, email, phone and WhatsApp
+
+## Services
+
+- [Web Design](https://thewebstudio.agency/web-design/): Custom, mobile-first websites and landing pages that make a premium first impression and guide visitors to get in touch.
+- [UI/UX Design](https://thewebstudio.agency/ui-ux-design/): Research, wireframes, prototypes and interface design for web apps, dashboards and digital products that feel effortless to use.
+- [Web Development](https://thewebstudio.agency/web-development/): Fast, secure and SEO-ready websites and web apps, custom built and tested on every device before launch.
+- [E-commerce Development](https://thewebstudio.agency/ecommerce-development/): Online stores with clear product pages, secure payments and simple order management, designed and built to sell.
+- [SEO](https://thewebstudio.agency/seo/): Technical SEO, on-page optimisation, local SEO and content that help your business rank on Google and turn searches into enquiries.
+- [Branding](https://thewebstudio.agency/branding/): Brand strategy, logo design and visual identity systems that make your business recognisable and consistent everywhere.
+- [Digital Marketing](https://thewebstudio.agency/digital-marketing/): Social media, paid advertising, email and content marketing that bring the right visitors to your website and convert them.
+- [Website Maintenance](https://thewebstudio.agency/website-maintenance/): Updates, backups, security monitoring, speed checks and content changes that keep your website healthy after launch.
+
+## Case studies
+
+- [PEN Foundation](https://thewebstudio.agency/works/pen-foundation/): 3D storytelling website for a patented foundation system (2026)
+- [RobotiX Institute](https://thewebstudio.agency/works/robotix-institute/): Conversion-focused redesign for a STEM robotics school (2025)
+- [Circle Communications](https://thewebstudio.agency/works/circle-communications/): A premium first website, launching soon (2026)
+- [TWS Website](https://thewebstudio.agency/works/tws-website/): Our own studio website, designed and built in-house (2026)
+
+## Blog posts
+
+- [7 Signs Your Business Website Needs a Redesign](https://thewebstudio.agency/blogs/signs-your-website-needs-a-redesign/): Is your website quietly costing you customers? Here are seven clear signs it's time for a redesign, and what to fix first.
+- [Conversion Rate Optimisation: How to Turn Website Visitors into Enquiries](https://thewebstudio.agency/blogs/conversion-rate-optimisation-guide/): More traffic isn't always the answer. A practical guide to conversion rate optimisation and turning the visitors you already have into enquiries.
+- [Core Web Vitals Explained: A Plain-English Guide for Business Owners](https://thewebstudio.agency/blogs/core-web-vitals-explained/): LCP, INP and CLS without the jargon: what Google's Core Web Vitals measure, why they matter and what you can do to improve them.
+
+## Optional
+
+- [Sitemap](https://thewebstudio.agency/sitemap.xml)
+- [LinkedIn](https://www.linkedin.com/company/thewebstudioagency/)
+- [Instagram](https://www.instagram.com/thewebstudio.agency/)

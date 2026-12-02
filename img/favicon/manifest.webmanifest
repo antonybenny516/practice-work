@@ -1,0 +1,19 @@
+{
+  "name": "TWS — The Web Studio",
+  "short_name": "TWS",
+  "icons": [
+    {
+      "src": "/img/favicon/android-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/img/favicon/android-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "theme_color": "#060608",
+  "background_color": "#060608",
+  "display": "standalone"
+}

@@ -1,0 +1,19 @@
+/* TEAM */
+    Founder: Daniel
+    UI/UX Designer: Ajul
+    SEO Executive: Antony
+    Marketer: Naeem
+    Studio: TWS — The Web Studio, Kerala, India
+
+/* THANKS */
+    Our clients: PEN Foundation, RobotiX Institute, Circle Communications
+
+/* SITE */
+    Last update: 2026-12-01
+    Language: English
+    Standards: HTML5, CSS3, JSON-LD
+    Components: GSAP, Lenis, Phosphor Icons
+    Fonts: Oswald, Inter, Source Code Pro, Oooh Baby
+    Contact: hello@thewebstudio.agency
+    LinkedIn: https://www.linkedin.com/company/thewebstudioagency/
+    Instagram: https://www.instagram.com/thewebstudio.agency/
