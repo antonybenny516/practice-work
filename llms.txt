@@ -37,6 +37,7 @@ Contact: hello@thewebstudio.agency · +91 90 90 20 90 26 (call or WhatsApp) · K
 - [7 Signs Your Business Website Needs a Redesign](https://thewebstudio.agency/blogs/signs-your-website-needs-a-redesign/): Is your website quietly costing you customers? Here are seven clear signs it's time for a redesign, and what to fix first.
 - [Conversion Rate Optimisation: How to Turn Website Visitors into Enquiries](https://thewebstudio.agency/blogs/conversion-rate-optimisation-guide/): More traffic isn't always the answer. A practical guide to conversion rate optimisation and turning the visitors you already have into enquiries.
 - [Core Web Vitals Explained: A Plain-English Guide for Business Owners](https://thewebstudio.agency/blogs/core-web-vitals-explained/): LCP, INP and CLS without the jargon: what Google's Core Web Vitals measure, why they matter and what you can do to improve them.
+- [Can Scroll-Driven Storytelling Turn a Website into a Memorable Brand Experience?](https://thewebstudio.agency/blogs/how-scroll-animation-shapes-the-modern-website-experience/): There is a difference between visiting a website and experiencing a brand. One gives you information about a business, while the other invites you to discover what makes that business worth remembering.
 
 ## Optional
 
